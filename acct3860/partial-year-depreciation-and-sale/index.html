@@ -342,12 +342,12 @@ button .sm { display: none; }
         </div>
         <div class="eq rv" id="v1">
           <div class="lbl">Vehicles depreciation, 20X1</div>
-          <div class="m words">= <span class="frac"><span>Book value at the beginning of 20X1</span><span>Useful life</span></span> × 2 × <span class="frac"><span>Months in 20X1</span><span>12</span></span></div>
+          <div class="m words">= <span class="frac"><span>Book value on March 31, 20X1</span><span>Useful life</span></span> × 2 × <span class="frac"><span>Months in 20X1</span><span>12</span></span></div>
           <div class="m rv" id="v1-2">= <span class="frac"><span><span class="amt c-red rv" id="v1-c">$160,000</span></span><span><span class="amt c-green rv" id="v1-l">8</span></span></span> × 2 × <span class="amt c-blue rv" id="v1-m">9/12</span></div>
           <div class="m rv" id="v1-3">= $20,000 × 2 × 9/12</div>
           <div class="m rv" id="v1-4">= $40,000 × 9/12</div>
           <div class="m rv" id="v1-5">= <span class="final" id="v1-res">$30,000</span></div>
-          <div class="m chk rv" id="v1-n1"><b class="note">Note 4:</b> No depreciation has been taken before 20X1, so book value at the beginning of 20X1 is the cost, $160,000.</div>
+          <div class="m chk rv" id="v1-n1"><b class="note">Note 4:</b> The vehicles were purchased on March 31, 20X1, and no depreciation has been taken yet, so book value is the cost, $160,000.</div>
           <div class="m chk rv" id="v1-n2"><b class="note">Note 5:</b> Under double-declining balance, the $12,000 residual value is not subtracted from cost. Book value may not fall below the residual value.</div>
         </div>
         <div class="notes">
@@ -499,12 +499,12 @@ window.WALK_TABS["1"] = {"req": ["1"], "steps": [
  {"show": ["e1-5"], "caption": "$216,000 ÷ 8 = $27,000 of depreciation for a full year."},
  {"show": ["e1-6"], "caption": "Equipment depreciation, 20X1 = $27,000 × 9/12 = $20,250."},
  {"show": ["e1-n"], "caption": "Residual value = 10% of cost = $240,000 × 10% = $24,000."},
- {"show": ["v1"], "caption": "Vehicles depreciation, 20X1 = book value at the beginning of 20X1 ÷ useful life × 2 × months in 20X1 ÷ 12. Vehicles use the double-declining-balance method."},
- {"show": ["v1-2"], "fly": [["t-vc", "v1-c"], ["t-vl", "v1-l"], ["p-d1", "v1-m"]], "use": ["t-vc", "t-vl"], "caption": "Book value at the beginning of 20X1 is the cost of the vehicles, $160,000. Useful life is 8 years, and 20X1 has 9 of 12 months of depreciation."},
- {"show": ["v1-3"], "caption": "$160,000 ÷ 8 = $20,000, one full year of straight-line depreciation."},
- {"show": ["v1-4"], "caption": "$20,000 × 2 = $40,000, double the straight-line amount, for a full year."},
+ {"show": ["v1"], "caption": "Vehicles depreciation, 20X1 = book value on March 31, 20X1 ÷ useful life × 2 × months in 20X1 ÷ 12. Vehicles use the double-declining-balance method."},
+ {"show": ["v1-2"], "fly": [["t-vc", "v1-c"], ["t-vl", "v1-l"], ["p-d1", "v1-m"]], "use": ["t-vc", "t-vl"], "caption": "Book value on March 31, 20X1, is the cost of the vehicles, $160,000. Useful life is 8 years, and 20X1 has 9 of 12 months of depreciation."},
+ {"show": ["v1-3"], "caption": "Book value ÷ useful life = $160,000 ÷ 8 = $20,000."},
+ {"show": ["v1-4"], "caption": "$20,000 × 2 = $40,000 of depreciation for a full year."},
  {"show": ["v1-5"], "caption": "Vehicles depreciation, 20X1 = $40,000 × 9/12 = $30,000."},
- {"show": ["v1-n1"], "caption": "No depreciation has been taken before 20X1, so book value at the beginning of 20X1 is the cost, $160,000."},
+ {"show": ["v1-n1"], "caption": "The vehicles were purchased on March 31, 20X1, and no depreciation has been taken yet, so book value is the cost, $160,000."},
  {"show": ["v1-n2"], "use": ["t-vr"], "caption": "Under double-declining balance, the $12,000 residual value is not subtracted from cost. Book value may not fall below the residual value."},
  {"show": ["l-n"], "caption": "Land is not depreciated, so the $100,000 cost of the land is not used."}]};
 window.WALK_TABS["2"] = {"req": ["2"], "steps": [
@@ -559,7 +559,7 @@ window.WALK_TABS["3"] = {"req": ["3"], "steps": [
  {"show": ["v2"], "caption": "Vehicles depreciation, 20X2 = book value at the beginning of 20X2 ÷ useful life × 2."},
  {"show": ["v2-2"], "fly": [["t-vc", "v2-c"], ["v1-res", "v2-d"], ["t-vl", "v2-l"]], "use": ["t-vc", "t-vl"], "caption": "Book value at the beginning of 20X2 = cost of $160,000 − 20X1 depreciation of $30,000 from requirement (1). Useful life is 8 years."},
  {"show": ["v2-3"], "caption": "Book value at the beginning of 20X2 = $160,000 − $30,000 = $130,000."},
- {"show": ["v2-4"], "caption": "$130,000 ÷ 8 = $16,250."},
+ {"show": ["v2-4"], "caption": "Book value ÷ useful life = $130,000 ÷ 8 = $16,250."},
  {"show": ["v2-5"], "caption": "Vehicles depreciation, 20X2 = $16,250 × 2 = $32,500."},
  {"show": ["v2-n1"], "caption": "Book value at the beginning of 20X2 = cost − 20X1 depreciation from requirement (1). 20X2 is a full year, so no fraction of the year is applied."},
  {"show": ["v2-n2"], "use": ["t-vr"], "caption": "Book value at the end of 20X2 = $130,000 − $32,500 = $97,500. Book value of $97,500 stays above the $12,000 residual value, so the full $32,500 is taken."}]};
